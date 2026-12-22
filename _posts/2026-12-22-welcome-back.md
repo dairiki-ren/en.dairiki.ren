@@ -2,7 +2,7 @@
 title: Welcome back...
 date: 2026-12-22 12:15:21 +0100
 categories: [Meta, Blog]
-tags: []
+tags: [meta, blog, wordpress, github-pages, jekyll, migration, selfhost]
 ---
 
 Hello there, thanks for stopping by and stumbling upon this blog!
