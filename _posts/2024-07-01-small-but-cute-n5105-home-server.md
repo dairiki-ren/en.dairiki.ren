@@ -40,7 +40,7 @@ Doesn't it look amazing! :P The lights also feel weirdly calming to watch, maybe
 
 With this in place now, I installed Docker onto this thing. I discovered Docker a bit earlier but never had an environment to experiment with it, so the home server is the ultimate opportunity for it. Looking back from now, all my services are running in Docker. And using bind mounts, all software configuration and stuff are all well organized and in one place... with the exception for Nextcloud. The developers behind the all-in-one variant must have gone really, really crazy... I will write a post just to tell all about it some time.
 
-On the network side of things, the ISP router supported [noip.com](http://noip.com "noip.com") so I just went with that for DDNS and a free hostname. I later moved to Cloudflare, but that's a topic for another post. :P
+On the network side of things, the ISP router supported [noip.com](https://noip.com "noip.com") so I just went with that for DDNS and a free hostname. I later moved to Cloudflare, but that's a topic for another post. :P
 
 So yeah, that was the initial setup of my server. I still am not sure how detailed I want to go with this series since sometimes, I just deploy something and forget how I did it or even when I did it... But I will definitely go through all the services I have running right now. So, stay tuned, see you next post!
 
